@@ -2,8 +2,6 @@
 
 **`Digital Craftsman (Developer/Designer/Storyteller)`**
 
-🧛‍♂️ I'm currently diving deep into the world of game development with my own <a href="https://vtm.su" target="_blank" rel="noreferrer">Vampire: The Masquerade LARP</a> web site.
-
 🎨 In my quest for knowledge, I'm exploring the realms of Three.js and GSAP, aiming to master these powerful tools.
 
 🌐 My personal playground is <a href="https://ocelloid.com" target="_blank" rel="noreferrer">ocelloid.com</a>. Feel free to explore.
