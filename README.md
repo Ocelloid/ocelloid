@@ -4,7 +4,7 @@ Senior full-stack engineer in Tbilisi, Georgia (UTC+4). I build web products wit
 
 **Now.** I lead the development of Semantika, an HR-tech assessment platform. I'm responsible for its architecture, releases and infrastructure, and I review a second developer's code. It is closed source, so you won't find the code here.
 
-**How I work.** I use coding agents every day. They follow written rules: what they may do without asking, what proof a task needs before it counts as done, and when a second model reviews the result.
+**How I work.** I use coding agents every day. They follow [written rules](https://github.com/ocelloid/agent-working-rules): what they may do without asking, what proof a task needs before it counts as done, and when a second model reviews the result.
 
 **Open projects**
 
